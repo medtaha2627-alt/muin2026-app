@@ -1,0 +1,16 @@
+{
+  "name": "المعين في الحراسة",
+  "short_name": "المعين",
+  "description": "تدبير الحراسة العامة بالمؤسسة التعليمية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14452F",
+  "theme_color": "#14452F",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
